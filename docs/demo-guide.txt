@@ -1,0 +1,17 @@
+BIOCOOL AI — FINAL PERSON 3 DEMO (supersedes earlier kits)
+Based on the final team README.md, sections 2, 3 and 5.
+
+SETUP: Extract this ZIP. Open BioCool_AI_Final.html in Chrome, Edge or another modern browser. No installs, server, internet or API keys needed. Use full screen or zoom out if necessary. BioCool_Final_Preview.png is the offline fallback screenshot.
+
+LIVE DEMO (45–60 seconds)
+1. Normal operation: 5 MW server load; 3 MGD at 18 C; 9 C rise; 4.95 MW transported, 0.05 MW backup. At the plant, the heat pump extracts 1.50 MW from returning effluent and adds 0.50 MW electricity, delivering 2 MW to digesters. 3.45 MW remains in effluent and must be safely discharged or rejected.
+2. Low wastewater flow: 1 MGD; 1.65 MW transported; 3.35 MW backup. Heating remains 2 MW under the illustrative COP and demand assumptions.
+3. Low digester demand: 0.5 MW useful heat; 0.375 MW extracted, 0.125 MW electricity; 4.58 MW residual heat. Backup stays 0.05 MW. This demonstrates why we need safe residual heat rejection rather than claiming a fully closed thermal loop.
+Optional: Hot effluent (28 C) triggers conservative cutoff, full 5 MW backup; dirty filter (40 kPa) triggers advisory inspection.
+
+SLIDE 5: Simulated sensors -> physics-based model -> rule-based recommendations -> dashboard. Proposed future ML forecasts load and fouling, optimizer selects setpoints, PLC enforces safety.
+SLIDE 6: Use screenshot, nominal case and the three scenarios above.
+
+LIMITATIONS: no live sensors, trained controller or validated plant data. All values are illustrative. No claim of net electricity/water/fuel/emissions savings. Exchanger/pipeline losses, other pump electricity, real equipment capacities and permit constraints excluded. Pressure alert at 30 kPa is an added illustrative threshold, not a design limit. Backup capacity must be sized for full load, not just nominal duty.
+
+TESTS: HTML rendered offline in Chromium using injected file content (local file navigation blocked by sandbox policy). Five presets and boundary inputs tested; three energy balance checks passed; no JS errors. Test opening the actual file on presentation laptop.
