@@ -8,6 +8,10 @@ NYC sustainability hackathon: a conceptual two-liquid thermal exchange system li
 
 Open `index.html` in Chrome or another modern browser. No dependencies, API keys or server required. The file contains the simulation, user interface and rule-based alerts. [Demo instructions](docs/demo-guide.txt) · [Dashboard screenshot](docs/dashboard-preview.png)
 
+## Visual process simulation
+
+Use the **Live process simulation** tab (or open `simulation.html`) for an animated two-liquid process schematic, real-time modeled telemetry, energy balance checks and scripted 24-hour playback. Both views use the same sliders, scenarios and equations. Playback is a sequence of steady-state snapshots, not a transient plant model or trained AI. All files run offline.
+
 ## Locked quantitative case study
 
 | Parameter | Nominal value |
