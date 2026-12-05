@@ -30,9 +30,9 @@ The product comprises two modular thermal exchange units, supply and return pipe
 
 ### Diagram A — Original team concept, corrected to two liquids
 
-![Two-liquid notebook concept](diagrams/two-liquid-concept.png)
+![Two-liquid thermal system](diagrams/two-liquid-system.svg)
 
-*Concept sketch. The diagrams below specify additional details omitted from the sketch: organic sludge feed, heat pump electricity, independent digester heating loop, backup cooling and effluent outlet.*
+*Technical concept diagram. See [hardware specification](hardware.md) for industrial components, temperature conditioning, instrumentation and validation requirements.*
 
 ### Diagram B — Overall circular infrastructure
 

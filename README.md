@@ -25,6 +25,10 @@ Open `index.html` in Chrome or another modern browser. No dependencies, API keys
 
 Hypothetical rounded results using the agreed simplified steady-state model. See [final team specification](docs/team-readme.md) for equations, assumptions, architecture, risks, roles and references. Heat recovered at the plant is part of the heat already transported by wastewater; do not double count it.
 
+## Hardware design
+
+[Industrial hardware specification, temperature control, sensor interface and engineering diagrams](docs/hardware.md) · [Two-liquid architecture (SVG)](docs/diagrams/two-liquid-system.svg)
+
 ## Team collaboration
 
 | Workstream | Suggested branch | Scope |
@@ -34,7 +38,7 @@ Hypothetical rounded results using the agreed simplified steady-state model. See
 | Software & AI | `software` | Simulation, alerts and demo |
 | Product & pitch | `presentation` | Slides, narrative and submission |
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Use pull requests into `main`; agree on changes to the locked case study before merging. The original notebook concept image referenced in the team specification was not supplied; a teammate can add it to `docs/diagrams/two-liquid-concept.png`.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Use pull requests into `main`; agree on changes to the locked case study before merging. The current technical architecture is available as an editable SVG linked above.
 
 ## Status and limitations
 
